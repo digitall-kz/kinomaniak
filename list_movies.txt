@@ -12,22 +12,22 @@ The Matrix | 1999
 Back to the Future | 1985
 
 # --- Animation / family ---
-Spirited Away | 2001
-My Neighbor Totoro | 1988
+tt0245429 | 2001
+tt0096283 | 1988
 Up | 2009
 Coco | 2017
 Toy Story | 1995
 The Lion King | 1994
-Paddington 2 | 2017
+tt4468740 | 2017
 Home Alone | 1990
 
 # --- Comedies ---
 The Grand Budapest Hotel | 2014
 Groundhog Day | 1993
 The Intouchables | 2011
-Amélie | 2001
+tt0211915 | 2001
 The Hangover | 2009
-Ivan Vasilievich: Back to the Future | 1973
+tt0070233 | 1973
 
 # --- Horror  ---
 The Shining | 1980
@@ -39,20 +39,20 @@ The Godfather | 1972
 Titanic | 1997
 The Lord of the Rings: The Fellowship of the Ring | 2001
 Oppenheimer | 2023
-Seven Samurai | 1954
-Schindler's List | 1993
+tt0047478 | 1954
+tt0108052 | 1993
 
 # --- Non-English ---
 Parasite | 2019
-Brother | 1997
-Leviathan | 2014
-Pan's Labyrinth | 2006
+tt0118767 | 1997
+tt2802154 | 2014
+tt0457430 | 2006
 Life Is Beautiful | 1997
-Moscow Does Not Believe in Tears | 1979
+tt0079579 | 1979
 
 # --- Old and calm (before 1980) / romance ---
 Roman Holiday | 1953
-Casablanca | 1942
+tt0034583 | 1942
 12 Angry Men | 1957
 The Notebook | 2004
 Pride & Prejudice | 2005
@@ -62,11 +62,9 @@ The Shawshank Redemption | 1994
 Forrest Gump | 1994
 
 # --- Kazakh films ---
-Tulpan | 2008
 Kelin | 2009
 The Road to Mother | 2016
 Harmony Lessons | 2013
 The Gentle Indifference of the World | 2018
 Kazakh Business in America | 2017
-Almaty, I Love You | 2012
 Yellow Cat | 2020
