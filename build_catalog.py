@@ -13,6 +13,10 @@ load_dotenv()
 MODEL = "gpt-6-luna"
 LIMIT = 300
 DESCRIPTIONS = Path("descriptions.json")
+FILMS = Path("films.json")
+KZ_FILMS = Path("films_kz.json") 
+FIELDS = {"id": str, "title": str, "year": int, "minutes": int, "genres": list,
+          "countries": list, "languages": list, "description": str}
 DESCRIBE_INSTRUCTIONS = """Ты помогаешь заполнить каталог фильмов. На входе английское название фильма в <название> и 
 краткий сюжет на английском в <сюжет>. Без вступления, Markdown и эмодзи.
 
@@ -94,6 +98,39 @@ def describe(client, raw):
     answer = answer.parsed
     return {"title_ru": answer.title_ru, "description": answer.description}
 
+def finish(catalog_data):  # Part 5 → ids, Kazakh films, final checks
+    films = []
+    for n, film in enumerate(catalog_data, 1):
+        films.append({"id": f"f-{n:03d}", **film}) 
+    films += json.loads(KZ_FILMS.read_text(encoding="utf-8"))
+
+    problems = check_catalog(films)
+    if problems:
+        raise SystemExit("Catalog is not valid:\n- " + "\n- ".join(problems))
+    return films
+
+def check_catalog(films):
+    """The same rules kino_check.py applies to films.json (check S03)."""
+    problems = []
+    if not 40 <= len(films) <= 60:
+        problems.append(f"{len(films)} films, need 40-60")
+    kz = [f for f in films if "Казахстан" in f["countries"]]
+    if len(kz) < 5:
+        problems.append(f"{len(kz)} Kazakh films, need at least 5")
+    ids = [f["id"] for f in films]
+    if len(ids) != len(set(ids)):
+        problems.append("duplicate ids")
+    titles = [f["title"] for f in films]
+    if len(titles) != len(set(titles)):
+        problems.append("duplicate titles")
+    for f in films:
+        for field, kind in FIELDS.items():
+            if not isinstance(f.get(field), kind):
+                problems.append(f"{f.get('id')}: field {field} must be {kind.__name__}")
+        if not f.get("description"):
+            problems.append(f"{f.get('id')}: empty description")
+    return problems
+
 def main():                 # glues everything together
     """
     results = read_list("list_movies.txt")
@@ -127,7 +164,7 @@ def main():                 # glues everything together
     except FileNotFoundError:
         cache = {}
     client = OpenAI()
-    for raw, film in zip(raw_data[:3], catalog_data[:3]):
+    for raw, film in zip(raw_data, catalog_data):
         imdb_id = raw["imdbID"]
         if imdb_id not in cache:
             cache[imdb_id] = describe(client, raw)
@@ -137,8 +174,9 @@ def main():                 # glues everything together
         film["description"] = cache[imdb_id]["description"]
 
     
-    Path("catalog.json").write_text(json.dumps(catalog_data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Converted {len(catalog_data)} movies to catalog.json")    
+    films = finish(catalog_data)
+    FILMS.write_text(json.dumps(films, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Wrote {len(films)} films to {FILMS}")    
 
 if __name__ == "__main__":
     main()
