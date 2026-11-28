@@ -42,10 +42,13 @@ def summary(rows):
           + ", ".join(f"{name} {count}" for name, count in outcomes.most_common()) + ")")
     print(f"Токенов: вход {total_in}, выход {total_out}, из них рассуждения {total_reasoning}")
     print(f"Стоимость всего журнала: ${usd:.4f}")
+    priced = [row for row in rows if row.get("usd")]
+    if priced:
+        print(f"Средняя цена одного вызова: ${usd / len(priced):.5f}")
     last = {row["model"]: row["usd"] for row in rows
             if row["outcome"] == "ok" and row.get("usd")}
     for model, usd in last.items():
-        print(f"10 000 рецептов по цене последнего на {model}: ${usd * 10_000:.2f}")
+        print(f"10 000 запросов по цене последнего на {model}: ${usd * 10_000:.2f}")
 
 
 def main():
