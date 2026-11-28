@@ -1,0 +1,122 @@
+[
+  {
+    "id": "f-001",
+    "title": "Интерстеллар",
+    "catalog": {
+      "year": 2014,
+      "minutes": 169
+    },
+    "model": {
+      "year": 2014,
+      "minutes": 169
+    }
+  },
+  {
+    "id": "f-008",
+    "title": "Матрица",
+    "catalog": {
+      "year": 1999,
+      "minutes": 136
+    },
+    "model": {
+      "year": 1999,
+      "minutes": 136
+    }
+  },
+  {
+    "id": "f-014",
+    "title": "История игрушек",
+    "catalog": {
+      "year": 1995,
+      "minutes": 81
+    },
+    "model": {
+      "year": 1995,
+      "minutes": 81
+    }
+  },
+  {
+    "id": "f-027",
+    "title": "Крёстный отец",
+    "catalog": {
+      "year": 1972,
+      "minutes": 175
+    },
+    "model": {
+      "year": 1972,
+      "minutes": 175
+    }
+  },
+  {
+    "id": "f-033",
+    "title": "Паразиты",
+    "catalog": {
+      "year": 2019,
+      "minutes": 132
+    },
+    "model": {
+      "year": 2019,
+      "minutes": 132
+    }
+  },
+  {
+    "id": "f-046",
+    "title": "Келин",
+    "catalog": {
+      "year": 2009,
+      "minutes": 82
+    },
+    "model": {
+      "year": 2004,
+      "minutes": 90
+    }
+  },
+  {
+    "id": "f-048",
+    "title": "Уроки гармонии",
+    "catalog": {
+      "year": 2013,
+      "minutes": 120
+    },
+    "model": {
+      "year": 2013,
+      "minutes": 120
+    }
+  },
+  {
+    "id": "f-050",
+    "title": "Казахский бизнес в Америке",
+    "catalog": {
+      "year": 2017,
+      "minutes": 91
+    },
+    "model": {
+      "year": 2025,
+      "minutes": 96
+    }
+  },
+  {
+    "id": "kz-02",
+    "title": "Шал",
+    "catalog": {
+      "year": 2012,
+      "minutes": 102
+    },
+    "model": {
+      "year": 1973,
+      "minutes": 92
+    }
+  },
+  {
+    "id": "kz-04",
+    "title": "Бизнес по-казахски",
+    "catalog": {
+      "year": 2016,
+      "minutes": 90
+    },
+    "model": {
+      "year": 2016,
+      "minutes": 90
+    }
+  }
+]
