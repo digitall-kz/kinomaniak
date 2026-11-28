@@ -1,6 +1,6 @@
 [
   {
-    "title": "Interstellar",
+    "title": "Интерстеллар",
     "year": 2014,
     "minutes": 169,
     "genres": [
@@ -15,10 +15,11 @@
     "languages": [
       "английский"
     ],
-    "source": "https://www.imdb.com/title/tt0816692/"
+    "source": "https://www.imdb.com/title/tt0816692/",
+    "description": "В антиутопическом будущем Земля становится почти непригодной для жизни. Команда астронавтов отправляется на поиски нового дома для человечества."
   },
   {
-    "title": "Gravity",
+    "title": "Гравитация",
     "year": 2013,
     "minutes": 91,
     "genres": [
@@ -34,10 +35,11 @@
       "английский",
       "гренландский"
     ],
-    "source": "https://www.imdb.com/title/tt1454468/"
+    "source": "https://www.imdb.com/title/tt1454468/",
+    "description": "Двое астронавтов пытаются выжить в космосе после того, как их шаттл повреждает обломками во время выхода в открытый космос."
   },
   {
-    "title": "The Martian",
+    "title": "Марсианин",
     "year": 2015,
     "minutes": 144,
     "genres": [
@@ -55,7 +57,8 @@
       "английский",
       "китайский"
     ],
-    "source": "https://www.imdb.com/title/tt3659388/"
+    "source": "https://www.imdb.com/title/tt3659388/",
+    "description": "Астронавт, оказавшийся в одиночестве на Марсе, должен проявить изобретательность, чтобы выжить и организовать возможное спасение."
   },
   {
     "title": "2001: A Space Odyssey",
